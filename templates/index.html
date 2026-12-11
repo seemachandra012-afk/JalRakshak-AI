@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071b16">
+  <meta name="description" content="JalRakshak AI — practical crop observations and smarter water management for farms.">
+  <title>JalRakshak AI | Smart Agriculture Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">J<span>✦</span></span><span><b>JalRakshak</b><small>SMART AGRICULTURE</small></span></a>
+    <div class="side-label" data-i18n="workspace">WORKSPACE</div>
+    <nav>
+      <a class="nav-link active" href="#overview"><span>▦</span><span data-i18n="overview">Overview</span></a>
+      <a class="nav-link" href="#crop"><span>⌕</span><span data-i18n="cropdoctor">AI Crop Doctor</span><em class="new-tag">AI</em></a>
+      <a class="nav-link" href="#water"><span>◉</span><span data-i18n="water">Water Intelligence</span></a>
+      <a class="nav-link" href="#weather"><span>☼</span><span data-i18n="weather">Weather</span></a>
+      <a class="nav-link" href="#impact"><span>↗</span><span data-i18n="impact">Impact & Insights</span></a>
+    </nav>
+    <div class="side-bottom">
+      <div class="help-card"><div class="help-icon">✳</div><b data-i18n="fieldready">Built for the field</b><p data-i18n="fieldcopy">Practical tools for better-informed farm decisions.</p></div>
+      <div class="profile"><div class="avatar">JR</div><div><b>JalRakshak Team</b><small data-i18n="projectworkspace">Project workspace</small></div><span class="online-dot"></span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+      <div class="breadcrumb"><span data-i18n="platform">Platform</span><b>/</b><strong data-i18n="overview">Overview</strong></div>
+      <div class="top-actions">
+        <span class="system-status"><i></i><span data-i18n="systemonline">SYSTEM ONLINE</span></span>
+        <select id="language" class="language-select" aria-label="Language"><option value="en">EN · English</option><option value="hi">HI · हिन्दी</option><option value="mr">MR · मराठी</option></select>
+        <button class="icon-btn" title="Notifications">♧</button>
+      </div>
+    </header>
+
+    <section class="content" id="overview">
+      <div class="welcome-row">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="agriintelligence">AGRICULTURAL INTELLIGENCE</span></div>
+          <h1 data-i18n="welcome">Grow smarter.<br><span>Save every drop.</span></h1>
+          <p class="subhead" data-i18n="subtitle">One workspace for crop observations, irrigation guidance and water awareness.</p>
+        </div>
+        <div class="date-chip"><span>◷</span><span id="today">Today</span><b>•</b><span data-i18n="liveworkspace">Live workspace</span></div>
+      </div>
+
+      <div class="hero-banner">
+        <div class="hero-copy"><div class="hero-kicker"><span>✦</span> JALRAKSHAK INTELLIGENCE</div>
+          <h2 data-i18n="heroheadline">Better decisions<br>start in the field.</h2>
+          <p data-i18n="herocopy">Scan a crop, understand soil moisture and make irrigation decisions with clearer information.</p>
+          <a href="#crop" class="primary-btn" data-i18n="scancrop">Scan a crop <span>↗</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="plant plant-a">♣</div><div class="plant plant-b">♣</div><div class="plant plant-c">♣</div><div class="water-ring ring-a"></div><div class="water-ring ring-b"></div><div class="art-caption">FIELD / 01 <b>●</b> SMART GROWTH</div></div>
+      </div>
+
+      <div class="section-heading"><div><span class="eyebrow">YOUR FARM, AT A GLANCE</span><h2 data-i18n="quicktools">Intelligence tools</h2></div><span class="muted small" data-i18n="demo note">Live inputs · transparent recommendations</span></div>
+      <div class="metric-grid">
+        <article class="metric-card"><div class="metric-top"><span class="metric-icon green">◉</span><span class="metric-label" data-i18n="cropinsights">CROP INSIGHTS</span><span class="metric-arrow">↗</span></div><strong>01</strong><p data-i18n="cropinsightcopy">Image-based crop observations</p><a href="#crop" data-i18n="openmodule">Open module →</a></article>
+        <article class="metric-card"><div class="metric-top"><span class="metric-icon blue">≈</span><span class="metric-label" data-i18n="watercare">WATER CARE</span><span class="metric-arrow">↗</span></div><strong>02</strong><p data-i18n="watercarecopy">Soil moisture & irrigation guidance</p><a href="#water" data-i18n="openmodule">Open module →</a></article>
+        <article class="metric-card"><div class="metric-top"><span class="metric-icon amber">☼</span><span class="metric-label" data-i18n="conditions">CONDITIONS</span><span class="metric-arrow">↗</span></div><strong>03</strong><p data-i18n="conditionscopy">Current weather information</p><a href="#weather" data-i18n="openmodule">Open module →</a></article>
+      </div>
+
+      <div class="module-grid">
+        <section class="panel crop-panel" id="crop">
+          <div class="panel-head"><div><div class="eyebrow">COMPUTER VISION</div><h2 data-i18n="cropdoctor">AI Crop Doctor</h2><p data-i18n="cropdesc">Capture a leaf or upload a crop image for cautious AI observations.</p></div><span class="pill">IMAGE AI</span></div>
+          <div class="camera-stage" id="cameraStage">
+            <video id="video" autoplay playsinline hidden></video><canvas id="canvas" hidden></canvas>
+            <div class="camera-placeholder" id="cameraPlaceholder"><div class="camera-symbol">⌗</div><b data-i18n="cameraarea">Your crop image appears here</b><span data-i18n="camerahelp">Use your camera or choose a clear JPG, PNG or WEBP image.</span></div>
+            <img id="preview" alt="Selected crop preview" hidden>
+            <div class="camera-corner c1"></div><div class="camera-corner c2"></div><div class="camera-corner c3"></div><div class="camera-corner c4"></div>
+          </div>
+          <div class="camera-actions"><button class="secondary-btn" id="startCamera">◎ <span data-i18n="livecamera">Live camera</span></button><button class="secondary-btn" id="capture" disabled>◉ <span data-i18n="capture">Capture</span></button><label class="secondary-btn upload-btn">↑ <span data-i18n="uploadphoto">Upload photo</span><input id="fileInput" type="file" accept="image/*" hidden></label><button class="primary-btn analyze-btn" id="analyze" disabled data-i18n="analyzecrop">Analyse crop <span>↗</span></button></div>
+          <div class="result-box" id="cropResult"><div class="result-empty"><span>✧</span><div><b data-i18n="awaitingimage">Awaiting crop image</b><small data-i18n="awaitingcopy">Your analysis will appear here. AI status is shown transparently.</small></div></div></div>
+          <p class="disclaimer" data-i18n="disclaimer">Important: AI observations are not a confirmed diagnosis. Check multiple plants and consult a qualified local agricultural expert before treatment.</p>
+        </section>
+
+        <section class="panel water-panel" id="water">
+          <div class="panel-head"><div><div class="eyebrow">SMART IRRIGATION</div><h2 data-i18n="waterintelligence">Water intelligence</h2><p data-i18n="waterdesc">Use a soil reading to get a transparent, configurable recommendation.</p></div><span class="pill blue-pill">RULE-BASED</span></div>
+          <div class="field-grid">
+            <label><span data-i18n="cropname">Crop</span><select id="cropType"><option>Wheat</option><option>Rice</option><option>Soybean</option><option>Cotton</option><option>Tomato</option><option>Other</option></select></label>
+            <label><span data-i18n="area">Area (acres)</span><input id="area" type="number" min="0" step="0.1" value="1"></label>
+            <label class="wide"><span data-i18n="moisture">Soil moisture reading (%)</span><div class="range-row"><input id="moisture" type="range" min="0" max="100" value="28"><output id="moistureValue">28%</output></div></label>
+            <label class="wide"><span data-i18n="threshold">Your configured alert threshold (%)</span><div class="range-row"><input id="threshold" type="range" min="5" max="80" value="35"><output id="thresholdValue">35%</output></div></label>
+          </div>
+          <button class="primary-btn full-btn" id="getAdvice" data-i18n="getguidance">Get irrigation guidance <span>↗</span></button>
+          <div class="result-box" id="waterResult"><div class="result-empty"><span>≈</span><div><b data-i18n="waitingreading">Waiting for a reading</b><small data-i18n="readingcopy">Adjust the moisture slider or connect a sensor later.</small></div></div></div>
+          <div class="sensor-note"><span class="pulse-dot"></span><span data-i18n="sensorready">Sensor integration endpoint included · ESP32 starter available</span></div>
+        </section>
+      </div>
+
+      <div class="lower-grid">
+        <section class="panel weather-panel" id="weather"><div class="panel-head"><div><div class="eyebrow">LOCAL CONDITIONS</div><h2 data-i18n="weather">Weather</h2><p data-i18n="weatherdesc">Fetch current conditions for a location.</p></div><span class="weather-icon">☀</span></div>
+          <div class="weather-input"><input id="city" value="Indore" aria-label="City"><button class="secondary-btn" id="getWeather" data-i18n="checkweather">Check weather</button></div>
+          <div id="weatherResult" class="weather-result"><span class="muted" data-i18n="weatherempty">Weather information will appear here.</span></div>
+          <small class="source-note">Weather source: Open-Meteo · forecasts may change.</small>
+        </section>
+        <section class="panel impact-panel" id="impact"><div class="panel-head"><div><div class="eyebrow">MEASURE, DON'T GUESS</div><h2 data-i18n="impacttitle">Water impact calculator</h2><p data-i18n="impactdesc">Compare measured water use across two trials.</p></div><span class="impact-icon">↗</span></div>
+          <div class="compare-fields"><label><span data-i18n="baseline">Baseline use (litres)</span><input id="baseline" type="number" value="1000" min="0"></label><label><span data-i18n="smartuse">Trial use (litres)</span><input id="smartuse" type="number" value="800" min="0"></label></div>
+          <button class="secondary-btn" id="calculate" data-i18n="calculate">Calculate comparison</button>
+          <div class="impact-output" id="impactOutput"><strong>—</strong><span data-i18n="entermeasurements">Enter your measured values to compare.</span></div>
+          <small class="source-note" data-i18n="impactnote">Only use real measurements from comparable trials. Default numbers are examples, not project results.</small>
+        </section>
+      </div>
+
+      <footer class="footer"><div class="footer-brand"><span class="brand-mark small-mark">J<span>✦</span></span><b>JalRakshak AI</b><span>© <span id="year"></span></span></div><div class="creator-line"><span data-i18n="createdby">CREATED BY</span> <b>{% for name in creators %}{{ name }}{% if not loop.last %} · {% endif %}{% endfor %}</b></div><span class="footer-note">Built for informed, water-conscious agriculture.</span></footer>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
